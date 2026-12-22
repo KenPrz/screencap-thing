@@ -125,7 +125,7 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/*.desktop
 
 %files -f Internationalization.lang
 %{_datadir}/%{name}/translations/Internationalization_grc.qm
-%doc README.md
+%doc README.flameshot.md
 %license LICENSE
 %dir %{_datadir}/%{name}
 %dir %{_datadir}/%{name}/translations

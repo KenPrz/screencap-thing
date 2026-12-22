@@ -22,8 +22,6 @@ powerful, but it's more than I need:
   I don't need an editor to open around every selection.
 - **I don't want to see it until I call it.** A permanent icon in the top bar
   was one more thing to look at.
-- **I didn't like the look.** The violet interface stands out when I want
-  something subtle.
 
 So I forked it to make the version I wanted: small, neutral, and invisible until
 the shortcut is pressed.

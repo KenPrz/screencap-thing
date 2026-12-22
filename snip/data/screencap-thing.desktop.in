@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Screen Snip
+Comment=Capture part of the screen to the clipboard
+Exec=@CMAKE_INSTALL_FULL_BINDIR@/screencap-thing
+Icon=applets-screenshooter
+Terminal=false
+Categories=Utility;Graphics;
+Keywords=screenshot;snip;capture;
+StartupNotify=false

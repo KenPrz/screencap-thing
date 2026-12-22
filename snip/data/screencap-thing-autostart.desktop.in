@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Screen Snip
+Comment=Keeps the snipping tool ready in the background
+Exec=@CMAKE_INSTALL_FULL_BINDIR@/screencap-thing --daemon
+Icon=applets-screenshooter
+Terminal=false
+NoDisplay=true
